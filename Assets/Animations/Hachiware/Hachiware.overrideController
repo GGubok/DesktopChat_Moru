@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Hachiware
+  m_Controller: {fileID: 9100000, guid: a94df7aba74e45e4f9dccef68432febd, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: c9f44a227998be4418b5ebafa3a375f7, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 6b8651e4a08dca2439132967a423897f, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: c0dacbd9da0cae74381a69501ecd4ebb, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 262c82d75c050af4f9445a614d25b4e6, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 3825e4f93fed644488269dfed6b8e7f8, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 509f4e3ae8d2ca64c8a0400dfad23cb3, type: 2}
